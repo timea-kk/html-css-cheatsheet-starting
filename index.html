@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>CSS Cheatsheet</title>
+        <link href="./styles.css" rel="stylesheet">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+
+    <body>
+      
+        <!--Header-->
+         <header>
+           <h1>CSS Cheatsheet</h1>
+         </header>
+
+         <!--CSS: Position Property-->
+         <div class="position">
+            
+            <h2>Position property</h2>
+            
+            <table>
+                <caption>CSS Position Property</caption>
+
+                <!--Table head-->
+                <thead>
+                    <tr id="head_values">
+                        <th scope="col">Value</th>
+                        <th scope="col">What it does</th>
+                        <th scope="col">How it works</th>
+                        <th scope="col">Best for</th>
+                    </tr>
+                </thead>
+
+                <!--Table body-->
+                <tbody>
+
+                    <!--Row 1-->
+                    <tr>
+                        <td><span>static</span></td>
+                        <td>Default normal flow</td>
+                        <td>Elements stack top-to-bottom in document order. Each element sits below the previous one in the markup.</td>
+                        <td>Regular page content, no special positioning needed</td>
+                    </tr>
+
+                    <!--Row 2-->
+                    <tr>
+                        <td><span>relative</span></td>
+                        <td>Offset from normal position</td>
+                        <td>Remains in document flow but shifts with top/left/right/bottom. The original space is preserved. Other elements do not move to fill the gap.</td>
+                        <td>Small adjustments, creating positioning context for absolute children</td>
+                    </tr>
+
+                    <!--Row 3-->
+                    <tr>
+                        <td><span>absolute</span></td>
+                        <td>Removed from flow</td>
+                        <td>Positions relative to nearest positioned ancestor (non-static parent). Other elements ignore its presence entirely.</td>
+                        <td>Tooltips, badges, overlays, dropdowns, modal content</td>
+                    </tr>
+
+                     <!--Row 4-->
+                    <tr>
+                        <td><span>fixed</span></td>
+                        <td>Positioned relative to viewport</td>
+                        <td>Anchored to browser window. Does not move when page scrolls. Always visible at same screen coordinates.</td>
+                        <td>Sticky navigation bars, floating action buttons, chat widgets, cookie banners</td>
+                    </tr>
+
+                     <!--Row 5-->
+                    <tr>
+                        <td><span>sticky</span></td>
+                        <td>Conditional fixed positioning</td>
+                        <td>Behaves as relative until scroll threshold is reached, then switches to fixed behavior.</td>
+                        <td>Table headers that remain visible, section headers, scrollspy navigation</td>
+                    </tr>
+
+                </tbody>
+
+
+            </table>
+         </div>
+
+    </body>
+</html>
